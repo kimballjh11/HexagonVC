@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Hexagon factor tree</title>
+<meta name="claude:search" content="A clickable factor tree for venture investing: criticality (why now, sorted by PEST and five forces) and proximity (why this company, sorted by benefit and barrier) pulled toward an inflection point drawn as a black hole. The center opens a window page on being neither too early nor too late, with a nuclear example. Each bucket opens its own page of variables with measures and sources. Includes a six-premise decision chain, the seven moats and team ideas. Near-black and copper, like an issue tree or brainstorm map.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0f0e0c;--ink:#f5f4f0;--soft:#a5a198;--line:#37332d;--c:#f0a060;--cu:#c8743a;--pan:#1b1815}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}h1,h2{font-weight:300;letter-spacing:-.015em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(25px,3vw,34px)}p{max-width:68ch}a{color:inherit}
+.m{font:400 13px/1.45 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.03em;color:var(--soft)}.cu{color:var(--c)}
+:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+.rail{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px max(4vw,16px);min-height:60px}
+.rail a,.rail button{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--ink)}.rail a:hover{color:var(--c)}
+.frame{position:relative;margin:0 max(2.6vw,10px);border:1px solid var(--line);padding:clamp(22px,3.4vw,44px) max(1.6vw,10px)}
+.frame::before,.frame::after{content:"";position:absolute;left:-7px;right:-7px;height:13px;pointer-events:none;background:linear-gradient(var(--soft),var(--soft)) 0 6px/13px 1px no-repeat,linear-gradient(var(--soft),var(--soft)) 6px 0/1px 13px no-repeat,linear-gradient(var(--soft),var(--soft)) 100% 6px/13px 1px no-repeat,linear-gradient(var(--soft),var(--soft)) calc(100% - 6px) 0/1px 13px no-repeat}
+.frame::before{top:-7px}.frame::after{bottom:-7px}.in{max-width:1180px;margin:auto}
+.foot{display:flex;flex-wrap:wrap;gap:0 24px;padding:10px max(4vw,16px) 28px}.foot a{min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px;text-decoration-color:var(--cu)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.tree{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);margin-top:clamp(18px,2.4vw,30px)}
+.side{position:relative;z-index:1;display:grid;gap:7px;grid-template-rows:auto;grid-auto-rows:minmax(0,1fr)}
+.side h2{font-size:clamp(20px,3vw,32px)}.side header{height:64px}
+.side a{display:flex;flex-direction:column;justify-content:center;border:1px solid #6b655b;background:var(--bg);padding:9px 12px;min-height:56px;text-decoration:none;transition:background .15s}
+.side a::before{content:attr(data-t);font:500 11px/1.3 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.side a b{display:block;font-weight:400;font-size:17px;line-height:1.25}.side a span{display:block;font-size:14px;line-height:1.3;color:var(--soft)}
+#tc a{border-color:#8a5530}#tc a b,#tc h2{color:var(--c)}.side a:hover,.side a:focus-visible{background:#2c2018}
+#mid{position:relative;min-height:420px}#mid svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#hole{position:absolute;transform:translate(-50%,-50%);border-radius:50%;z-index:2}
+@media(max-width:700px){.side a span,.side a::before{display:none}.side a{padding:6px 9px;min-height:54px}.side a b{font-size:15px;line-height:1.15}.side header{height:72px}.tree{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr) minmax(0,1.05fr)}}
+</style>
+<main>
+<section data-page="tree">
+<div class="rail m"><span>Factor tree · brainstorm</span><span>HX·WM</span></div>
+<div class="frame"><div class="in">
+<h1>Two pulls, one inflection point</h1>
+<p style="margin-top:10px;color:var(--soft)">Click a bucket to open it. Proximity is set up for pre-seed and early seed.</p>
+<div class="tree">
+<div class="side" id="tc"><header><h2>Criticality</h2><p class="m">Why now</p></header></div>
+<div id="mid"><svg id="wire" aria-hidden="true"></svg><a id="hole" href="#window" aria-label="Window: not too early, not too late"></a></div>
+<div class="side" id="tp"><header><h2>Proximity</h2><p class="m">Why this company</p></header></div>
+</div></div></div>
+<nav class="foot m"><a href="#scoring">How it becomes a decision</a><a href="#window">The window</a><a href="#ideas">Team ideas</a><a href="#all">All variables</a><a href="#frameworks">Frameworks used</a></nav>
+</section>
+</main>
+
+<style>
+.hd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 32px;align-items:end;margin-bottom:26px}.hd p.q{font-size:20px;font-weight:300;color:var(--soft);margin-top:8px}
+.hd .m{text-align:right}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.box{background:var(--pan);border:1px solid var(--line);padding:18px 18px 6px}.box>h3{font-weight:400;font-size:19px;color:var(--c);padding-bottom:12px}.P .box>h3{color:var(--ink)}
+.v{display:grid;grid-template-columns:22px minmax(0,1fr);border-top:1px solid var(--line);padding:12px 0}.v>i{font-style:normal;color:var(--c);font-weight:500}
+.v b{font-weight:500}.v p{font-size:15px;line-height:1.42;color:#d5d2ca}.v p.m{margin-top:5px;font-size:13px;color:var(--soft)}.v p.t{color:var(--c)}
+.ex{margin-top:38px}.ex>p{margin-top:10px}.ex h2+.two{margin-top:18px}
+.later{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.later li{border:1px dashed #6b655b;padding:5px 10px;font-size:14px;color:var(--soft)}
+.sib{display:flex;flex-wrap:wrap;gap:6px;margin-top:38px;border-top:1px solid var(--line);padding-top:18px}
+.sib a,.fil button{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;border:1px solid var(--line);text-decoration:none;font:400 15px "IBM Plex Sans",system-ui,sans-serif;background:none;color:var(--ink);cursor:pointer}
+.sib a:hover,.fil button:hover{border-color:var(--c)}.sib a[aria-current],.fil button[aria-pressed=true]{background:var(--cu);border-color:var(--cu);color:#14110d}
+table{border-collapse:collapse;width:100%;margin-top:18px;font-size:15px;line-height:1.42}th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-top:1px solid var(--line);font-weight:400}thead th{color:var(--soft);border:0;font-size:14px}tbody th{font-weight:500}
+.s{white-space:nowrap}.s::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;border:1px solid var(--c)}.s.y::before{background:var(--c)}.s.h::before{background:linear-gradient(90deg,var(--c) 50%,transparent 50%)}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:20px}.flow li{background:var(--pan);border:1px solid var(--line);padding:14px;font-size:15px;line-height:1.42;color:#d5d2ca}.flow b{display:block;font-weight:300;font-size:22px;color:var(--ink);margin-bottom:6px}
+.lead{font-size:20px;font-weight:300;margin-top:12px}
+.gate{counter-reset:g;margin-top:20px}.gate li{counter-increment:g;display:grid;grid-template-columns:44px minmax(0,5fr) minmax(0,6fr);gap:4px 18px;padding:16px 0;border-top:1px solid var(--line)}.gate li::before{content:counter(g);display:grid;place-items:center;width:34px;height:34px;background:var(--cu);color:#14110d;font:500 15px "IBM Plex Mono",monospace}
+.gate b{font-weight:400;font-size:19px;line-height:1.3}.gate p{font-size:15px;color:#d5d2ca}.gate p.m{font-size:13px;color:var(--soft);margin-bottom:6px}
+.fil{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 10px}.allg{columns:3 250px;column-gap:34px;margin-top:22px}.allg div{break-inside:avoid;margin-bottom:22px}.allg h3{font-weight:400;font-size:18px;color:var(--c)}.allg h3 a{text-decoration:none}.allg .pp a{color:var(--ink)}.allg li{font-size:15px;padding:3px 0}.allg li.off{opacity:.25}
+@media(max-width:820px){.flow{grid-template-columns:minmax(0,1fr)}.hd{grid-template-columns:minmax(0,1fr)}.hd .m{text-align:left}}
+@media(max-width:620px){.two{grid-template-columns:minmax(0,1fr);gap:14px}.gate li{grid-template-columns:44px minmax(0,1fr)}.gate li div{grid-column:2}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack th,.stack td{border:0;padding:2px 0}.stack td[data-l]::before{content:attr(data-l) ": ";color:var(--soft)}.stack td.s::before{content:""}.box{padding:14px 13px 4px}}
+</style>
+
+<script>{
+// name | direction (↑ higher is better, ↓ lower is better, ⇄ sorts the case) | measure | source | access (p public, h paid or Harmonic, d ask the company) | f = already in our metric framework | trigger
+// C is sorted by PEST plus five forces. P is sorted by benefit and barrier. The window reads both against time and price.
+const B=[
+{k:"government",s:"C",t:"Political",n:"Government",q:"Is the state clearing the way or paying?",g:[
+["Rules in place",["Final rules|↑|Rules that favor it minus rules that restrict it|Federal Register|p","Proposed rules|↑|Open proposals and information requests naming it|Federal Register|p","Trade protection|↑|Effective tariff or control on competing imports|USITC, BIS|p","Permit time|↓|Median days from filing to approval|FAA, FERC, NRC, FDA|p"]],
+["Money going out",["Budget lines|↑|Enacted appropriations for the technology|Congress.gov, DoD budget|p|f|Step up on last year","Contract dollars|↑|Total obligations across the sector|USAspending|p|f|Step up on last year","Research grants|↑|SBIR, ARPA-E and NSF awards|SBIR.gov, NSF, ARPA-E|p","Tax credits and loans|↑|Credits claimed and loan guarantees issued|Treasury, DOE|p|f|Step up on last year"]]]},
+{k:"cost",s:"C",t:"Economic",n:"Cost",q:"Is it becoming cheaper than what it replaces?",g:[
+["The new way",["Unit cost trend|↓|Yearly change in cost per unit of output, such as $/kWh|NREL, IEA, BNEF|p|f|Falling faster than 10% a year","Learning rate|↑|Cost decline each time total volume doubles|NREL, IEA, papers|p|f|15% or more","Volume doublings|↑|How many times total volume doubles in a year|IEA, trade bodies|p|f|0.5 or more","Idiot index|↓|Finished price ÷ raw material cost|FRED prices, teardown reports|p|f|High and falling"]],
+["The old way",["Parity gap|↓|(New unit cost − old unit cost) ÷ old unit cost|NREL, EIA, BNEF|p|f|Within 20% and closing","Old product price|↑|Producer price index for what it replaces|FRED, ALFRED|p","Old running cost|↑|Energy, labor and compliance cost per unit of the existing method|BLS, EIA|p","Switching cost|↓|Retrofit, downtime and requalification ÷ purchase price|Buyer interviews|h"]]]},
+{k:"demand",s:"C",t:"Economic",n:"Demand",q:"Are buyers asking for it?",g:[
+["Buying now",["Penetration|↑|New technology’s share of new sales or installs, and how fast it is rising|IEA, EIA, trade bodies|p|f|3% to 15% and accelerating","Private offtakes and tenders|↑|Count and value of private purchase agreements and RFPs|Filings, trade press|p|f|Step up on last year","Supplier backlog|↑|Backlog ÷ annual revenue at listed suppliers|EDGAR|p","Repeat buyers|↑|Share of buyers placing a second order|Industry surveys|h"]],
+["Need ahead",["End market growth|↑|Growth over the last three years in the market that needs this|EIA, Census|p","Forecast revisions|↑|How far official demand forecasts moved since last year|Past and current EIA and IEA outlooks|p","Old way retiring|↑|Share of existing capacity set to retire within 10 years|EIA 860, BEA fixed assets|p","Labor shortage|↑|Open jobs per worker in the work it replaces|BLS JOLTS|p"]]]},
+{k:"capital",s:"C",t:"Economic",n:"Capital",q:"Is money flowing in?",g:[
+["Private money",["Rounds per month|↑|Startup rounds per month, above what all sectors did|SEC Form D, Harmonic|p|f|Up 50% on last year","First-time raises|↑|Startups taking their first outside round|Harmonic, Form D|h","Specialist funds active|↑|Deep tech funds with at least one deal in 12 months|Harmonic|h","Incumbents on cap tables|↑|Rounds with a strategic investor|Harmonic, press releases|h"]],
+["Listed companies and rates",["Public peer returns|↑|Sector basket return minus the broad index|Market prices|p","Incumbent capex|↑|Yearly change in capital spending|EDGAR|p","Incumbent acquisitions|↑|Startups bought in the last 12 months|EDGAR 8-K, press releases|p","Rate sensitivity|↓|Change in project return for each 1 point move in rates|FRED plus a project model|p|f|Low"]]],
+x:`<h2>The life of a “VC expansion”</h2><p>Team idea: track hiring and VC deals per month in every sector, then strip out what the wider economy explains, such as interest rates and total VC. What is left is the sector’s own surge.</p><ol class="flow"><li><b>Quiet</b>Deals move with the economy. Nothing left over.</li><li><b>First rounds</b>Specialists and first-time raises pick up.</li><li><b>Surge</b>Deals and hiring both run well above the economy.</li><li><b>Crowded</b>Generalists arrive. Round sizes jump. The edge is mostly gone.</li><li><b>Cooling</b>Deals fall while hiring lags behind.</li></ol><p>Hexagon wants to enter at “First rounds.” Average round size stays a readout, not an input, because bigger rounds are the outcome we are trying to predict.</p>`},
+{k:"society",s:"C",t:"Social",n:"Society",q:"Will people build it and accept it?",g:[
+["Builders moving in",["Sector hiring rate|↑|Monthly growth in postings, above the all-sector rate|Job boards, Harmonic|h|f|Up 30% on last year","Talent flow|↑|Net moves from incumbents and labs into startups|Harmonic|h|f|Positive and rising","New founders from top labs|↑|Founders leaving leading labs or incumbents|Harmonic|h","Graduates in core fields|↑|Degrees awarded in the skills it needs|NCES, NSF|p"]],
+["Public acceptance",["Public support|↑|Change in the share of the public in favor|Gallup, Pew|p","Coverage tone|↑|Tone of news coverage, not its volume|GDELT|p","Local opposition|↓|Lawsuits and contested permits per project|Court records, trade press|p","Activist pressure|↓|Campaigns and shareholder proposals against it|EDGAR proxy filings, press|p"]]]},
+{k:"technology",s:"C",t:"Technological",n:"Technology",q:"Does it work well enough to sell?",g:[
+["What it can do today",["Physics headroom|↓|Current performance ÷ theoretical limit|Papers, NREL|p|f|Below 50%","Capability growth|↑|Yearly gain in the spec buyers care about, such as torque density|Papers, datasheets|p","Best readiness level|↑|Highest TRL anyone in the sector has reached, 1 to 9|DOE, NASA and DoD reports|p","Field reliability|↑|Operating hours between failures in deployed units|Operator reports, trade studies|h"]],
+["What is coming out of labs",["Patent growth|↑|Yearly growth in filings under the relevant patent codes|USPTO|p|f|Above 15%","Paper growth|↑|Yearly growth in papers and preprints|OpenAlex, arXiv|p|f|Above 20%","Lab spinouts|↑|New companies built on licensed university or national lab work|Tech transfer offices|p","Published standards|↑|New test and safety standards|ISO, ASTM, UL catalogs|p"]]]},
+{k:"industry",s:"C",t:"Five forces",n:"Industry structure",q:"Is power shifting toward new sellers?",g:[
+["Suppliers",["Input lead time|↑|Yearly change in weeks to get the scarcest part|Distributor quotes, ISM survey|h|f|Rising with price","Input price|↑|Yearly change in price of the scarcest input|FRED, ALFRED, USGS|p|f|Rising with lead time","Futures curve|↑|Near price minus later price for the key commodity|CME, ICE|h|f|Near price higher","Country concentration|↑|HHI of production share by country|USGS|p|f|Above 2,500"]],
+["Buyers and rivals",["Buyer concentration|↓|HHI of purchases among buyers. A few large buyers set the terms|USAspending, EIA, filings|p||Below 2,500 or falling","Buyers opening up|↑|Share of contracts and offtakes won by suppliers under 10 years old|USAspending, filings|p||Step up on last year","Seller concentration|↓|HHI of revenue share among current sellers|EDGAR, Census|p|f|Falling","Planned capacity vs demand|↓|Capacity pipeline ÷ projected demand|IEA, filings|p|f|Below 1.0 is short, above 1.3 is overbuilt"]]],
+x:`<p>Each of the five forces is read once: suppliers, buyers and rivals here, substitutes in <a href="#cost">Cost</a>. A tight input pulls in whoever can fix it, and <a href="#path-to-build">Path to build</a> charges whoever depends on it.</p>`},
+{k:"founders",s:"P",t:"Team",n:"Founders",q:"Are these the right people for this industry?",g:[
+["Who they are",["Hands-on depth|↑|Years working on this exact problem|Harmonic, references|h","Built it before|↑|Past products shipped or companies built|Harmonic, references|h","Early hires pulled in|↑|First hires from top labs, incumbents or past teams|Harmonic|h|f","Skills covered|↑|Of build, make and sell, how many the founders can do|First meeting|d"]],
+["Fit with the industry",["Paths to first buyers|↑|Of the first ten target buyers, how many they can reach directly|First meeting|d","Standing in the field|↑|Clearances, licenses and papers the founders hold themselves|OpenAlex, license records|p","Insider advisors|↑|Advisors who worked in the sector. Investors count in Funding|Harmonic|h","Speed of learning|↑|How much the plan improved between two meetings|Our call notes|d"]]],
+l:["Headcount growth","Senior departures","Hires from direct peers","Empty key seats","Offer acceptance"]},
+{k:"wedge",s:"P",t:"Benefit",n:"Wedge",q:"Is the first market narrow, painful and worth entering?",g:[
+["The pain",["Cost of the problem|↑|Dollars a year one buyer loses to it|Buyer calls|d","Buyer urgency|↑|Share of buyers who rank it in their top three problems|Buyer calls|d","Money spent on workarounds|↑|What buyers already pay to get around it|Buyer calls, filings|d","Buyer power in the first market|↓|Largest buyer’s share of the first market, and whether buyers could build it themselves|Buyer calls, filings|d"]],
+["The way in",["Spending on the old product|⇄|Yearly spending this company could replace. Little spending means a new market, judged by closing speed|Census, EDGAR|p","Incumbent’s trade-off|↑|Would matching it cost the incumbent its own sales? Scored 0 to 3|Diligence|d|f","First market focus|↑|Is there one named buyer type and one use? Scored 0 to 3|Pitch, diligence|d","Next markets in reach|↑|Other uses the same core technology can serve|Pitch, diligence|d"]]],
+l:["Time to revenue","Share of first market won","Sales cycle"]},
+{k:"product",s:"P",t:"Benefit",n:"Product",q:"Is it much better, and is it closing the gap?",g:[
+["Proof so far",["Technology readiness|↑|TRL, 1 to 9, and how fast it is climbing|Diligence|d|f|Climbing. The 6+ bar is for later rounds","Build speed|↑|Prototype versions per year|Diligence|d|f|Accelerating","Biggest risk tested|↑|Has the riskiest assumption been tested? Scored 0 to 3|Diligence|d","Outside validation|↑|Independent tests, papers or lab results|Papers, lab reports|p"]],
+["Edge over the incumbent",["Performance multiple|↑|Target key spec ÷ incumbent’s spec|Test data, datasheets|d|f|3x or more","Closing speed|↑|Yearly gain in the key spec ÷ yearly rise in what target buyers need. Above 1, the gap d is shrinking|Test data, buyer calls|d||Above 1","Expected price to buyer|↓|Expected delivered price ÷ incumbent’s price|Cost model|d|f|Half or less","Room in the physics|↑|Theoretical limit ÷ the spec they promise|Papers|p"]]],
+l:["Uptime at customer sites","Time to install","Approvals earned","Milestones on time"]},
+{k:"path-to-build",s:"P",t:"Benefit",n:"Path to build",q:"Could this be made at a price that works?",g:[
+["Making it",["Manufacturing plan|↑|MRL, 1 to 10. Low is normal, no plan is not|Diligence|d|f|A credible plan","Parts you can buy today|↑|Share of the parts list that is off the shelf|Parts list|d","Exposure to concentrated inputs|↓|Share of parts cost from inputs with HHI above 2,500|Parts list, USGS|d|f|Low or covered","Manufacturing partner|↑|Has someone quoted or agreed to make it? Scored 0 to 3|Company|d"]],
+["Economics on paper",["Target unit cost|↓|Modeled cost at scale ÷ incumbent’s cost|Cost model|d|f|Cheapest quarter","Price vs materials|↓|Expected price ÷ raw material cost of its parts|Parts list, FRED|d|f|Room to fall","Units to learn on|↑|Units planned in the first three years. More units, faster learning|Company plan|d","Capital per unit of capacity|↓|Modeled factory cost ÷ yearly capacity|Cost model, peer filings|d|f|Below sector median"]]],
+l:["Yield","Unit doubling time","Gross margin","Margin gain with volume","Unit cost rank","Relative learning rate","Warranty cost","Overhead per unit","Price held at renewal","Single-source parts","Supplier lead time","Parts on hand"]},
+{k:"early-demand",s:"P",t:"Proof",n:"Early demand",q:"Is anyone pulling for it before it is ready?",g:[
+["Interest",["Design partners|↑|Buyers helping shape the product|Company, references|d","Inbound share|↑|Share of buyer talks the buyer started|Company|d","Seniority of the contact|↑|Share of talks with someone who holds a budget|Company|d","Second meeting rate|↑|Buyers who took a second meeting ÷ first meetings|Company|d"]],
+["Commitment",["Letters of intent|↑|Number and dollar value signed|Company|d","Paid pilots|↑|Pilots the buyer pays for|Company, references|d|f|At least one","Buyer engineering time|↑|Hours a buyer’s own engineers have put in|References|d","Established buyers|↑|Share of interest from established companies or agencies, not startups|Company, press releases|d"]]],
+l:["Contracted capacity","Backlog growth","Top customer share","Net revenue retention","Government contract wins","Pilot to paid rate"]},
+{k:"funding",s:"P",t:"Runway",n:"Funding",q:"Does this round reach the next proof point?",g:[
+["Use of money",["Capital to next proof|↓|Dollars needed to hit the next technical or buyer milestone|Company plan|d|f|Lower than peers","Runway past the milestone|↑|Months of cash left after the next proof point|Company plan|d","Progress per dollar|↑|Milestones reached ÷ money raised so far, bootstrapping included|Harmonic, Form D|h","Share spent on building|↑|Product and engineering ÷ total spending|Company|d"]],
+["Backers",["Investor quality|↑|Backers with past wins in the sector|Harmonic|h","Room to follow on|↑|Share of the round held by funds that can lead or join the next|Harmonic|h","Grants won|↑|SBIR, ARPA-E and state awards|SBIR.gov, USAspending|p|f|Present","Founder ownership|↑|Founders’ share after this round|Cap table|d"]]],
+l:["Burn multiple","Capital to first profitable unit","Insiders reinvesting"]},
+{k:"moats",s:"P",t:"Barrier",n:"Moats",q:"If it works, can a funded rival take it away?",g:[
+["Demand side: in the customer",["Network effects|↑|Does each new user make it better for the others? Scored 0 to 3. A long user list alone does not count|Diligence|d","Switching costs|↑|Time, money and risk for a buyer to leave after a year ÷ purchase price|Buyer calls|d","Intangible assets|↑|Patents, licenses and approvals on the core idea, filed or held|USPTO, license and agency records|p|f"]],
+["Supply side and market size",["Scale economies|↑|Fixed share of unit cost at target volume. Higher means cost falls faster as volume grows|Cost model|d","Cost advantages|↑|Costs it avoids that rivals cannot: a process, site or resource only it has. Survives if volume halves|Diligence|d","Process power|↑|Months a funded rival would need to copy how it builds|Expert calls|d","Efficient scale|↑|If the market fits only one to three sellers, is this company first in line? Scored 0 to 3|Cost models, diligence|d"]]],
+l:["Brand","Contract length"],
+x:`<h2>Seven moats, one test</h2><p>Could a funded, competent rival compete it away within a few years? If yes, it is an advantage on a clock, not a moat. Moats build at different speeds: switching costs in months; network effects, scale and cost advantages in years; brand and process power in decades. At pre-seed, look for the fast ones and a plan that stacks the slow ones. Moats decay, so score them again at every reading.</p>`},
+{k:"window",s:"W",n:"Window",q:"Are we early enough, but not too early?",g:[
+["Too early: drag",["Blockers cleared|↑|Share of the criticality triggers now met, read across the buckets|Bucket triggers|p||Most met, the rest easing","Years to the last blocker|↓|Time until the hardest unmet trigger clears on its current slope|Bucket slopes|p||Within our holding period","Years to t*|↓|Expected years to the steepest stretch ÷ years we can hold, from the fan of futures|Our model|p||Below 1, with the fan narrowing"]],
+["Too late: priced in",["Price lag|↑|Change in C and P minus change in valuation since the last round|Our scores, Harmonic|h|f|Positive","Asking price vs peers|↓|Asking valuation ÷ median at the same stage and sector|Harmonic|h||At or below the median","Hype ratio|↓|Growth in news and search ÷ growth in the bucket slopes|GDELT, Google Trends|p|f|Below 1","Generalists arriving|↓|Share of the theme’s rounds led by funds new to the sector|Harmonic|h||Low and flat"]]],
+x:`<h2>Early is not optimal</h2><p>The window has two edges. Too early is drag: in Golder and Tellis’s study, about half of market pioneers failed, against 8% of the early leaders who came after them. Too late, the price has moved. The window is not a third pull. It reads the other buckets against time and price.</p>
+<h2 style="margin-top:38px">The nuclear test</h2><p>Nuclear looked ready in the early 2000s, and that revival failed. A good window should say “too early” through 2011 and “forming” now. Each blocker sits in one bucket:</p>
+<table class="stack"><thead><tr><th>Blocker</th><th>Around 2011</th><th>Now</th><th>Status</th></tr></thead><tbody id="nuke"></tbody></table>
+<p style="margin-top:18px"><strong>Gas is not what changed.</strong> It was cheap around 2011 and it is cheap now. Demand, buyers and funding changed. A model that only watched the price gap would likely have missed it, which is why the window counts blockers across buckets rather than one number.</p>
+<p>It is still early: some experts point out that most power actually ordered for data centers is natural gas.</p>
+<p class="m" style="margin-top:14px">Sources: <a href="https://www.eia.gov/TODAYinENERGY/detail.php?id=67344">EIA demand</a>, <a href="https://www.eia.gov/outlooks/steo/report/natgas.php">EIA gas</a>, <a href="https://webarchive.library.unt.edu/web/20120916050848/http:/www.eia.gov/forecasts/aeo/er/pdf/tbla13.pdf">EIA 2012 outlook</a>, <a href="https://city-journal.org/article/nuclear-power-atomic-energy-artificial-intelligence">City Journal</a>, <a href="https://datacenterknowledge.com/energy-power-supply/ai-data-centers-are-fueling-a-nuclear-comeback">Data Center Knowledge</a>, <a href="https://www.techspot.com/news/110862-big-tech-ai-boom-reviving-america-nuclear-debate.html">TechSpot</a>, <a href="https://rhg.com/research/nuclear-energy-outlook/">Rhodium</a>, <a href="https://www.techtarget.com/news/Nuclear-renaissance-is-hyperscaler-PR-hype-experts-agree/833993/">TechTarget</a>. Statuses are our read.</p>`}];
+
+const nuke=[["Electricity demand","Flat. Grew 0.1% a year from 2005 to 2019","Grew 1.7% a year from 2020 to 2025","y","Cleared","Demand"],["Buyers","Utilities with no need for new plants","Microsoft signed for 20 years, Meta for more than 6 gigawatts","y","Cleared","Demand"],["Private money","Hard to finance after the 2008 crisis","Record $3 billion into small reactor startups in 2025","y","Cleared","Capital"],["Licensing","Built for large, conventional plants","ADVANCE Act of 2024 told the regulator to modernize","h","Easing","Government"],["Public support","Fukushima, March 2011","Bipartisan: the Act passed the Senate 88 to 2","h","Easing","Society"],["Price of gas","$4.39 in 2010, down from $6.96 in 2007","$3.53 in 2025","n","Not cleared","Cost"],["Cost of a new reactor","High","Could fall if many get built. Not proven yet","n","Not cleared","Cost"]];
+const ind=[["Energy","Government, Cost, Society","Path to build, Funding","Has licensed or built plants, knows utilities"],["Compute","Demand, Industry structure, Technology","Product, Early demand","Has shipped chips or systems, can reach hyperscalers"],["Aerospace","Cost, Government, Technology","Product, Funding","Has flown hardware, knows certification"],["Defense","Government, Industry structure, Demand","Early demand, Moats","Holds clearances, knows how programs get bought"],["Life sciences","Technology, Government, Capital","Product, Moats","Has published in the field, has run trials"],["Industrials","Cost, Industry structure, Demand","Wedge, Path to build","Has run a plant, knows the buyer’s floor"]];
+const ideas=[["A Bloomberg-style portal with a chatbot: pick a market, see its companies and scores","The end product. This tree is what sits behind each score, so every number in the portal can open to its bucket.",""],["Collect hiring rates and VC deals per month across sectors, then remove macro conditions to see the life of a VC expansion","Built into two variables, plus a five-stage view","capital"],["Keep the model simple and linear so people can read it","Each score is a plain weighted average","scoring"],["Order the important questions like a decision tree. Being 10x better only matters if the old technology already has a big market","Six premises in order, each a gate. Spending on the old product now sorts the entry: a new market is judged by closing speed, not discounted","scoring"],["The logic will differ by industry, and some questions matter more in some","First guess at the key buckets for six industries","scoring"],["Score the founders themselves, and whether they fit the industry","Founders is now its own bucket, with half of it on industry fit","founders"]];
+const twins=[["Patents","Growth in all filings","This company’s core filings"],["Hiring","Sector hiring rate","Who this company’s first hires are"],["Public money","Total grants and contracts","Grants this company won"],["Readiness","Best TRL in the sector","This company’s TRL"],["Inputs","Country concentration","Its exposure to those inputs"],["Buyers","Buyer concentration","Buyer power in its first market"]];
+
+const $=i=>document.getElementById(i),acc={p:"Public",h:"Paid",d:"Ask the company"},full={C:"Criticality",P:"Proximity",W:"Window"},dir={"↑":"higher is better","↓":"lower is better","⇄":"sorts the case, not scored"};
+const sideOf=s=>B.filter(b=>b.s===s),vars=b=>b.g.flatMap(g=>g[1]).map(v=>v.split("|"));
+const total=s=>sideOf(s).reduce((n,b)=>n+vars(b).length,0);
+for(const s of ["C","P"])$(s==="C"?"tc":"tp").insertAdjacentHTML("beforeend",sideOf(s).map(b=>`<a href="#${b.k}" data-t="${b.t}"><b>${b.n}</b><span>${b.q}</span></a>`).join(""));
+
+const row=v=>{const [n,d,m,src,a,f,t]=v.split("|");return `<li class="v"><i aria-label="${dir[d]}">${d}</i><div><b>${n}</b><p>${m}</p><p class="m">${acc[a]}: ${src}</p>${t?`<p class="m t">Trigger: ${t}</p>`:""}</div></li>`};
+const page=(k,rail,body,c="")=>`<section data-page="${k}" class="${c}" hidden><div class="rail m"><a href="#tree">← Back to the tree</a><span>${rail}</span></div><div class="frame"><div class="in">${body}</div></div><div class="foot"></div></section>`;
+const bucket=b=>page(b.k,b.s==="W"?"t < t*":`${b.s}(t)`,`<div class="hd"><div><h1>${b.n}</h1><p class="q">${b.q}</p></div><p class="m">${full[b.s]}${b.t?` · ${b.t}`:""}<br>↑ higher is better<br>↓ lower is better${vars(b).some(v=>v[1]==="⇄")?"<br>⇄ sorts the case, not scored":""}</p></div>
+<div class="two">${b.g.map(g=>`<div class="box"><h3>${g[0]}</h3><ul>${g[1].map(row).join("")}</ul></div>`).join("")}</div>
+${b.l?`<div class="ex"><h2>Too early to ask</h2><p>These need revenue, a factory or a bigger team. They switch on from about Series A.</p><ul class="later">${b.l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`:""}
+${b.x?`<div class="ex">${b.x}</div>`:""}
+${b.s==="W"?"":`<nav class="sib" aria-label="Other ${full[b.s]} buckets">${sideOf(b.s).map(o=>`<a href="#${o.k}"${o===b?' aria-current="page"':""}>${o.n}</a>`).join("")}</nav>`}`,b.s);
+
+const tb=(h,rows,c="stack")=>`<table class="${c}"><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((x,i)=>i?`<td data-l="${h[i]}">${x}</td>`:`<th>${x}</th>`).join("")}</tr>`).join("")}</tbody></table>`;
+const L=ks=>ks.map(k=>`<a href="#${k}">${B.find(b=>b.k===k).n}</a>`).join(", ");
+const spine=[["The physics allows it",`<a href="#technology">Physics headroom</a>, <a href="#product">Room in the physics</a>`,"No: shelve it. No other bucket can rescue it."],
+["The market is turning",L(["government","cost","demand","capital","society","technology"]),"No: keep watching. A company that leads anyway is the team’s open question."],
+["Power is shifting toward new sellers",L(["industry"]),"No: buyers, suppliers or incumbents keep the gains. Find the layer of the chain where profit collects, or shelve it."],
+["This company is closing the gap fastest",L(["founders","wedge","product","path-to-build","early-demand","funding"]),"Sort the entry first. A lot spent on the old product: 10x better counts in full. Little spent: a new market, which incumbents ignore, so judge it by closing speed, not size. Founders weigh most at pre-seed, and a weak fit stops here. No leader: track it, or build it ourselves if C is high."],
+["Its lead can hold",L(["moats"]),"No: it is an advantage on a clock. Track it."],
+["We are inside the window",L(["window"]),"Too early: track it and write down what would reopen it. Too late: pass."]];
+const out=sideOf("P").flatMap(vars).filter(v=>v[4]!=="d").length;
+const scoring=page("scoring","pull ∝ C · P / d²",`<h1>How it becomes a decision</h1>
+<p class="lead">Invest when the physics allows it, the market is turning, power is shifting toward new sellers, this company is closing the gap fastest, its lead can hold, and we are inside the window.</p>
+<p style="margin-top:10px;color:var(--soft)">Each premise must hold, so one “no” ends the chain. Each is backed by several readings, so one weak reading weakens it without breaking it. Every bucket backs exactly one premise.</p>
+<ol class="gate">${spine.map(s=>`<li><b>${s[0]}</b><div><p class="m">Backed by ${s[1]}</p><p>${s[2]}</p></div></li>`).join("")}</ol>
+<div class="ex"><h2>How a reading becomes a score</h2><ol class="flow"><li><b>Variable</b>One dated reading, stamped with the day it became public.</li><li><b>Slope</b>Watch the slope, not the level: its change since the last reading. Levels only set the triggers.</li><li><b>Compare</b>C against the market’s own history. P against funded peers at the same stage.</li><li><b>Score</b>Readings average into buckets, buckets into C or P. Missing ones show as missing. Weights are set before anyone sees a curve.</li><li><b>Window</b>Quiet, forming, compounding or collapsing. We enter while it is forming.</li></ol></div>
+<div class="ex"><h2>What pre-seed changes</h2><p>From the outside we can see ${out} of the ${total("P")} proximity variables. The rest come from meeting the company, so P starts as a short interview, not a data feed.</p><p>The price check changes too. There is often no earlier round to compare with, so compare the asking price with peers at the same stage.</p></div>
+<div class="ex two"><div><h2>One fact, one place</h2><p style="margin-top:10px">Market totals go to C. This company’s part goes to P.</p>${tb(["Data","In C","In P"],twins)}</div><div><h2>Left out on purpose</h2><p style="margin-top:10px"><strong>Valuation step-ups and round sizes.</strong> They are the outcome we are predicting.</p><p style="margin-top:12px"><strong>Years to parity and adoption acceleration.</strong> Both calculated from variables already in the tree.</p></div></div>
+<div class="ex"><h2>What matters most, by industry</h2><p>First guesses for the team to argue with. Every bucket still counts. These would count more.</p>${tb(["Industry","In C","In P, after Founders","A founder who fits"],ind)}</div>`);
+const ideaP=page("ideas","From the group chat",`<h1>Team ideas and where they went</h1>${tb(["Idea","What changed","Open"],ideas.map(i=>[i[0],i[1],i[2]?`<a href="#${i[2]}">${{capital:"Capital",scoring:"Decision",founders:"Founders"}[i[2]]}</a>`:"Not built yet"]))}
+<div class="ex"><h2>One clash to settle</h2><p>The team wants a simple linear model. The deck multiplies: C × P ÷ d². Averages are used inside each score here, and the two scores are then read side by side, so nothing gets multiplied yet.</p></div>`);
+const F=[["all","All"],["p","Public"],["h","Paid or Harmonic"],["d","Ask the company"],["f","In our framework"],["n","New"]];
+const allP=page("all","C(t) + P(t)",`<h1>All ${total("C")+total("P")+total("W")} variables</h1><div class="fil" id="fil">${F.map(f=>`<button id="f-${f[0]}" data-k="${f[0]}">${f[1]}</button>`).join("")}</div><p class="m" id="cnt" aria-live="polite"></p><div class="allg">${B.map(b=>`<div data-s="${b.s}"${b.s==="P"?' class="pp"':""}><h3><a href="#${b.k}">${b.n}</a></h3><ul>${vars(b).map(v=>`<li data-a="${v[4]}" data-f="${v[5]?"f":"n"}">${v[0]}</li>`).join("")}</ul></div>`).join("")}</div>`);
+const fw=[["Logic tree and MECE","Minto",`Each side is sorted by one rule; <a href="#scoring">one fact, one place</a>`],
+["Deductive spine, inductive support","Minto",`<a href="#scoring">Six premises in order</a>, each backed by its own buckets`],
+["PEST","Aguilar",`The six PEST buckets in Criticality, <a href="#government">Government</a> to <a href="#technology">Technology</a>`],
+["Five forces","Porter",`<a href="#industry">Industry structure</a>; substitutes in <a href="#cost">Cost</a>`],
+["HHI concentration","US merger guidelines",`Buyer, seller and supplier concentration in <a href="#industry">Industry structure</a>; input exposure in <a href="#path-to-build">Path to build</a>`],
+["Value stick","Brandenburger and Stuart",`The Benefit buckets: <a href="#wedge">Wedge</a>, <a href="#product">Product</a>, <a href="#path-to-build">Path to build</a>`],
+["Benefit plus barrier","Helmer",`How <a href="#tree">Proximity</a> is sorted`],
+["Seven moats","Helmer, Morningstar",`<a href="#moats">Moats</a>, one variable per moat`],
+["Jobs to be done","Christensen",`The pain in <a href="#wedge">Wedge</a>`],
+["Beachhead entry","Moore",`First market focus and next markets in <a href="#wedge">Wedge</a>`],
+["Innovator’s dilemma: watch the slopes","Christensen",`Closing speed in <a href="#product">Product</a>; the entry sort and incumbent’s trade-off in <a href="#wedge">Wedge</a>`],
+["Wright’s law","Wright",`Learning rate in <a href="#cost">Cost</a>; units to learn on in <a href="#path-to-build">Path to build</a>`],
+["S-curve","Foster",`Physics headroom in <a href="#technology">Technology</a>; room in the physics in <a href="#product">Product</a>`],
+["First movers vs early leaders","Golder and Tellis",`The too-early edge of the <a href="#window">Window</a>`]];
+const fwP=page("frameworks","STRAT 401",`<h1>Frameworks used</h1><p style="margin-top:12px;color:var(--soft)">The strategy frameworks behind the tree, and where each one shows up.</p>${tb(["Framework","From","Where it shows up"],fw)}`);
+document.querySelector("main").insertAdjacentHTML("beforeend",B.map(bucket).join("")+scoring+ideaP+allP+fwP);
+$("nuke").innerHTML=nuke.map(r=>`<tr><th>${r[0]}<br><span class="m">${r[5]}</span></th><td data-l="Around 2011">${r[1]}</td><td data-l="Now">${r[2]}</td><td class="s ${r[3]}">${r[4]}</td></tr>`).join("");
+const pick=k=>{document.querySelectorAll("#fil button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));const ok=e=>k==="all"||e.dataset.a===k||e.dataset.f===k,n={C:0,P:0,W:0};
+ document.querySelectorAll(".allg li").forEach(e=>{const o=ok(e);e.classList.toggle("off",!o);if(o)n[e.closest("[data-s]").dataset.s]++});$("cnt").textContent=`${n.C} of ${total("C")} criticality, ${n.P} of ${total("P")} proximity, ${n.W} of ${total("W")} window`};
+$("fil").addEventListener("click",e=>{const b=e.target.closest("button");if(b)pick(b.dataset.k)});pick("all");
+
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const draw=()=>{const s=$("wire"),b=$("mid").getBoundingClientRect(),w=b.width,h=b.height;if(!w)return;s.setAttribute("viewBox",`0 0 ${w} ${h}`);
+ const ys=t=>[...$(t).querySelectorAll("a")].map(a=>{const r=a.getBoundingClientRect();return r.top-b.top+r.height/2});
+ const yc=ys("tc"),yp=ys("tp"),cx=w/2,cy=(yc[0]+yc[yc.length-1])/2,R=Math.min(78,w*.25),e=R*1.12;
+ const arc=(x0,y0,d,i)=>{const x1=cx-d*e,y1=cy+(y0-cy)*.1,q=`M${x0} ${y0}C${x0+d*w*.2} ${y0} ${x1-d*w*.14} ${y1} ${x1} ${y1}`,c=d>0?"#f0a060":"#f5f4f0";
+  return `<path d="${q}" fill="none" stroke="${c}" stroke-width="1.5" opacity=".8"/>`+(still?"":`<circle r="2.4" fill="${c}"><animateMotion dur="${5+i%3}s" begin="-${i*1.3}s" repeatCount="indefinite" path="${q}" calcMode="spline" keyTimes="0;1" keySplines=".5 0 .9 .6"/></circle>`)};
+ const rings=[1.5,1.75,2,2.25].map((k,i)=>`<ellipse cx="${cx}" cy="${cy}" rx="${R*k}" ry="${R*k*.2}" fill="none" stroke="#c8743a" stroke-width="1" opacity="${.5-i*.1}"/>`).join("");
+ const rx=R*1.2,band=`<path d="M${cx-rx} ${cy}A${rx} ${R*.27} 0 0 0 ${cx+rx} ${cy}L${cx+R*.96} ${cy}A${R*.96} ${R*.14} 0 0 1 ${cx-R*.96} ${cy}Z" fill="#f0a060"/>`;
+ s.innerHTML=`<defs><radialGradient id="gl"><stop offset=".3" stop-color="#c8743a" stop-opacity=".42"/><stop offset="1" stop-color="#c8743a" stop-opacity="0"/></radialGradient></defs><circle cx="${cx}" cy="${cy}" r="${R*2.9}" fill="url(#gl)"/>${rings}`
+ +yc.map((y,i)=>arc(0,y,1,i)).join("")+yp.map((y,i)=>arc(w,y,-1,i+2)).join("")
+ +`<circle cx="${cx}" cy="${cy}" r="${R*1.04}" fill="#0f0e0c" stroke="#f0a060" stroke-width="1.5"/><circle cx="${cx}" cy="${cy}" r="${R*.94}" fill="#080706"/>${band}<text x="${cx}" y="${cy-R*.3}" text-anchor="middle" font-size="${R*.42}" font-weight="300" fill="#f5f4f0">t*</text>
+ <text x="${cx}" y="${cy+R*1.04+26}" text-anchor="middle" font-size="14" fill="#f5f4f0"><tspan x="${cx}">Enter just</tspan><tspan x="${cx}" dy="1.3em">before t*</tspan></text>`;
+ Object.assign($("hole").style,{left:cx+"px",top:cy+"px",width:R*2.1+"px",height:R*2.1+"px"})};
+
+const pages=[...document.querySelectorAll("[data-page]")];
+const go=()=>{const k=location.hash.slice(1),p=pages.find(x=>x.dataset.page===k)||pages[0];pages.forEach(x=>x.hidden=x!==p);scrollTo(0,0);if(p===pages[0])draw()};
+addEventListener("hashchange",go);addEventListener("keydown",e=>{if(e.key==="Escape"&&location.hash&&location.hash!=="#tree")location.hash="tree"});
+go();const ro=new ResizeObserver(draw);ro.observe($("mid"));
+}</script>
+</body></html>
